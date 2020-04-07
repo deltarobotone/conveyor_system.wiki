@@ -30,6 +30,8 @@ Welcome to the conveyor system assembly. This page is a step by step tutorial to
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(13).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(13).PNG)
 
+## Step 3.3: Drive and drive drum assembly
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(14).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(14).PNG)
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(15).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(15).PNG)

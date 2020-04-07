@@ -1,6 +1,6 @@
 Welcome to the conveyor system assembly. This page is a step by step tutorial to build this system. Usually you need 1 hour. Please check [your tools](https://github.com/deltarobotone/conveyor_system/wiki/Step-1-:-Check-your-tools) and [your parts](https://github.com/deltarobotone/conveyor_system/wiki/Step-2:-Check-your-parts) before you start with the conveyor system assembly task.
 
-## Step 3.1:
+## Step 3.1: Preparing of drums
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(1).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(1).PNG)
 
@@ -15,6 +15,8 @@ Welcome to the conveyor system assembly. This page is a step by step tutorial to
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(6).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(6).PNG)
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(7).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(7).PNG)
+
+## Step 3.2: Assembling of drum carry frame
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(8).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(8).PNG)
 

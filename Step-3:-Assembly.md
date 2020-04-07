@@ -7,4 +7,6 @@ Place the circuit board to the position which is shown in the following image (f
 
 ## Congratulations! You have assembled the conveyor system successfully!
 
-## [Next -> Step 4 - Control with Delta-Robot One](https://github.com/deltarobotone/conveyor_system/wiki/Step-4:-Control-with-Delta-Robot-One)****
+## [<- Back Step 2: Check your parts](https://github.com/deltarobotone/conveyor_system/wiki/Step-2-:-Check-your-parts)
+
+## [Next -> Step 4 - Control with Delta-Robot One](https://github.com/deltarobotone/conveyor_system/wiki/Step-4:-Control-with-Delta-Robot-One)

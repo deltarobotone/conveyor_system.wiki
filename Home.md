@@ -15,4 +15,4 @@ Now it‘s time to build your own conveyor system!
 
 ****[Step 3 - Assembly](https://github.com/deltarobotone/conveyor_system/wiki/Step-3:-Assembly)****
 
-****[Step 4 - Assembly](https://github.com/deltarobotone/conveyor_system/wiki/Step-3:-Control-with-Delta-Robot-One)****
+****[Step 4 - Control with Delta-Robot One](https://github.com/deltarobotone/conveyor_system/wiki/Step-3:-Control-with-Delta-Robot-One)****

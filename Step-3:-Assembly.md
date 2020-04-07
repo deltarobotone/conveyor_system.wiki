@@ -99,11 +99,9 @@ Welcome to the conveyor system assembly. This page is a step by step tutorial to
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(42).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(42).PNG)
 
-## Congratulations! You have assembled the conveyor system successfully!
-
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(43).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(43).PNG)
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(44).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(44).PNG)
+## Congratulations! You have assembled the conveyor system successfully!
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(45).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(45).PNG)
 

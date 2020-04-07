@@ -44,7 +44,7 @@ Welcome to the conveyor system assembly. This page is a step by step tutorial to
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(19).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(19).PNG)
 
-## Step 3.5: Insert top frame
+## Step 3.4: Insert drum stretcher frame
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(20).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(20).PNG)
 
@@ -54,14 +54,13 @@ Welcome to the conveyor system assembly. This page is a step by step tutorial to
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(23).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(23).PNG)
 
-## Step 3.4: Insert drum stretcher frame
+## Step 3.5: Insert top frame 
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(24).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(24).PNG)
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(25).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(25).PNG)
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(26).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(26).PNG)
-
+## Step 3.6: Side frame assembly
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(27).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(27).PNG)
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_assembly/conveyor_system_assembly%20(28).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_assembly/conveyor_system_assembly%20(28).PNG)

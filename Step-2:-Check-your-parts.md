@@ -39,6 +39,6 @@ In the history of developing Delta-Robot One all 3D-Printed parts were produced 
 | 4x | Screw<br>M3x14mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(3).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(3).PNG)|[Link](https://www.amazon.de/Zylinderschrauben-mit-Innensechskant-Vollgewinde-Zylinderkopfschrauben/dp/B078TMN7GQ/ref=sr_1_63?m=A3CZZ1IZ45HRES&s=merchant-items&ie=UTF8&qid=1551027842&sr=1-63&keywords=m3+x+14+sc+normteile)|Amazon.com|
 | 4x | Screw<br>M3x6mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/metal_parts/metal_parts%20(4).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/metal_parts/metal_parts%20(4).PNG)|[Link](https://www.amazon.de/Zylinderschrauben-mit-Innensechskant-Vollgewinde-Zylinderkopfschrauben/dp/B078TJX457/ref=sr_1_111?m=A3CZZ1IZ45HRES&s=merchant-items&ie=UTF8&qid=1551027623&sr=1-111&keywords=m3+x+6+sc+normteile)|Amazon.com|
 
-## [<- Back Step 1: Check your parts](https://github.com/deltarobotone/conveyor_system/wiki/Step-1:-Check-your-tools)
+## [<- Back Step 1: Check your tools](https://github.com/deltarobotone/conveyor_system/wiki/Step-1-:-Check-your-tools)
 
 ## [Next -> Step 3: Assembly](https://github.com/deltarobotone/conveyor_system/wiki/Step-3:-Assembly)

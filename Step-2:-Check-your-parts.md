@@ -53,12 +53,12 @@ In the history of developing Delta-Robot One all 3D-Printed parts were produced 
 ### Option 1: DC-Motor without encoder
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
-| 1x | Screw<br>M5x40mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(22).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(22).PNG)|[Link]()|Amazon.com|
+| 1x | Screw<br>M5x40mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(28).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(28).PNG)|[Link]()|Amazon.com|
 
 ### Option 2: DC-Motor with encoder
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
-| 1x | Screw<br>M3x14mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(23).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(23).PNG)|[Link]()|Amazon.com|
+| 1x | Screw<br>M3x14mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(31).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(31).PNG)|[Link]()|Amazon.com|
 
 ## [<- Back Step 1: Check your tools](https://github.com/deltarobotone/conveyor_system/wiki/Step-1-:-Check-your-tools)
 

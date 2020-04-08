@@ -1,5 +1,5 @@
 # Check your parts
-Before building your robot please check if all of the parts are there! The conveyor_system of is basicly made of plywood and acrylic glas. The production process is taken by a laser cutting machine. Choose the colour of the system by yourself and make the world more colourful! Share your design on instagram [#deltarobotone](https://www.instagram.com/deltarobotone/)
+Before building your conveyor system please check if all of the parts are there! The conveyor_system of is basicly made of plywood and acrylic glas. The production process is taken by a laser cutting machine. Choose the colour of the system by yourself and make the world more colourful! Share your design on instagram [#deltarobotone](https://www.instagram.com/deltarobotone/)
 
 # Lasercut parts
 

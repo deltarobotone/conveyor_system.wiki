@@ -53,12 +53,12 @@ In the history of developing Delta-Robot One all 3D-Printed parts were produced 
 ### Option 1: DC-Motor without encoder
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
-| 1x | Motor<br>62RPM|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(28).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(28).PNG)|[Link](https://www.amazon.de/gp/product/B0752ZY6YW/ref=ppx_yo_dt_b_asin_image_o04_s00?ie=UTF8&psc=1)|Amazon.com|
+| 1x | DC-Motor<br>12V 62RPM|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(28).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(28).PNG)|[Link](https://www.amazon.de/gp/product/B0752ZY6YW/ref=ppx_yo_dt_b_asin_image_o04_s00?ie=UTF8&psc=1)|Amazon.com|
 
 ### Option 2: DC-Motor with encoder
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
-| 1x | DC-Motor<br>100RPM|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(31).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(31).PNG)|[Link](https://www.amazon.de/gp/product/B075575BJH/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)|Amazon.com|
+| 1x | DC-Motor<br>12V 100RPM|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(31).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(31).PNG)|[Link](https://www.amazon.de/gp/product/B075575BJH/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)|Amazon.com|
 
 ## [<- Back Step 1: Check your tools](https://github.com/deltarobotone/conveyor_system/wiki/Step-1-:-Check-your-tools)
 

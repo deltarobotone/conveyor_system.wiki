@@ -7,7 +7,6 @@ In the history of developing Delta-Robot One all layers parts were produced by [
 <br>
 <br>
 1x - plywood - 6mm - File: 0_Conveyor_Layer_6mm.dxf<br>
-<br>
 1x - acrylic glass blue - 3mm - File: 1_Frame_Side_3mm.dxf<br>
 1x - acrylic glass blue - 3mm - File: 2_Frame_Drive_Side_3mm.dxf<br>
 1x - acrylic glass blue - 3mm - File: 3_Frame_Top_3mm.dxf<br>
@@ -48,6 +47,7 @@ In the history of developing Delta-Robot One all 3D-Printed parts were produced 
 | 4x | Screw<br>M3x6mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(24).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(24).PNG)|[Link]()|Amazon.com|
 | 4x | Screw<br>M3x14mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(25).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(25).PNG)|[Link]()|Amazon.com|
 | 4x | Screw<br>M3x6mm|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(26).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(26).PNG)|[Link]()|Amazon.com|
+| 1x | Belt<br>720x35|[<img src="https://github.com/deltarobotone/image_database/blob/master/conveyor_system_parts/conveyor_system_parts%20(27).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/conveyor_system_parts/conveyor_system_parts%20(27).PNG)|[Link]()|Amazon.com|
 
 # Electronics parts
 ### Option 1: DC-Motor without encoder

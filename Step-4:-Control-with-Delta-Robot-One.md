@@ -16,7 +16,7 @@ This function is controling an external motor connected to the pinout (M+,M-) of
 
 In the next step you can write your own control function using the interface of OneSystemLibrary:
 
-The following lines are showing the external motor example of the One System Library. Select this example at Arduino IDE to do the first steps with Delta-Robot One an the Conveyor System.
+The following lines are showing the external motor example of the One System Library. Select this example at Arduino IDE to control Conveyor System.
 
 ```c
 //Create the DeltaRobotOne-Object

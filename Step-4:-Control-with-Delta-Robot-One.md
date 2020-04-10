@@ -8,6 +8,14 @@ The Arduino Library for Delta-Robot One contains the code which provides the con
 
 Sourcecode: [>>>One System Library<<<](https://github.com/deltarobotone/one_system_library)
 
+We recommend to use the FullSystemDemo of OneSystem Library to do the first steps wit Delta-Robot One and Conveyor System. The basic functions to control the drive of Conveyor System are implemented in this demo. Use the menu of Delta-Robot One and navigate to Ext. Motor.
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(9).PNG" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(9).PNG)
+
+This function is controling an external motor connected to the pinout (M+,M-) of One Circuit Board (5V). Start and stop the motor by pressing the encoder button. Rotate the encoder to change the speed of the motor. Go back with center button.
+
+In the next step you can write your own control function using the interface of OneSystemLibrary:
+
 The following lines are showing the external motor example of the One System Library. Select this example at Arduino IDE to do the first steps with Delta-Robot One an the Conveyor System.
 
 ```c
